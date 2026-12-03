@@ -68,17 +68,17 @@ STORIES = [
          fact="Pantone 14-4812 \u00b7 Art Basel week", mark="REPORTED",
          scene="pantone",
          line="Pantone\u2019s Aqua Splash show opens in Miami"),
-    dict(n=10, kicker="LAW \u00b7 TEXAS", head="Execution day passes, stayed",
-         fact="Firing squad was set for today", mark="OFFICIAL", scene="hasan",
-         line="Hasan execution day passes \u2014 firing squad stayed"),
+    dict(n=10, kicker="LAW \u00b7 TEXAS", head="Stay lifted, firing squad set for 1 p.m.",
+         fact="10th Circuit lifts stay; Supreme Court appeal expected", mark="OFFICIAL", scene="hasan",
+         line="Hasan stay vacated; firing squad set for 1 p.m. CT"),
     dict(n=11, kicker="LAW \u00b7 THE HAGUE", head="Duterte trial reaches day four",
          fact="Opened 30 Nov \u00b7 still in session", mark="REPORTED",
          scene="duterte",
          line="Duterte trial continues into its fourth day"),
-    dict(n=12, kicker="ENERGY \u00b7 HORMUZ", head="Two Indians safe after strike",
-         fact="Crew safe, India confirms today", mark="REPORTED",
+    dict(n=12, kicker="UN \u00b7 NEW YORK", head="Boakai chairs UN seafarers debate",
+         fact="Liberia's first Council presidency since 1961", mark="REPORTED",
          scene="tanker",
-         line="Two Indians safe after Hormuz tanker strike"),
+         line="Boakai chairs UN debate on seafarers at sea"),
     dict(n=13, kicker="SPORT \u00b7 CAPE TOWN", head="Sevens heads to Cape Town",
          fact="10th anniversary weekend", mark="REPORTED", scene="sevens",
          line="Sevens heads to Cape Town for 10th anniversary"),
@@ -86,30 +86,30 @@ STORIES = [
     dict(n=14, line="Rajya Sabha takes up three key bills"),
     dict(n=15, line="Opposition questions Parliament expansion plan"),
     dict(n=16, line="Lebanon hardens line on Hezbollah amid protests"),
-    dict(n=17, line="Smithsonian Asian Pacific museum plans advance"),
-    dict(n=18, line="EVA Air restores Taipei\u2013New Delhi direct flights"),
-    dict(n=19, line="Four Indian boxers reach World Cup finals"),
-    dict(n=20, line="Jason Wilcox leaves Manchester United role"),
+    dict(n=17, line="Japan services PMI slows to six-month low, 50.9"),
+    dict(n=18, line="China services PMI beats forecast, rising to 51.4"),
+    dict(n=19, line="Four Indian boxers fight for gold in Cup finals today"),
+    dict(n=20, line="Australia trade surplus narrows to A$1.54 billion"),
     dict(n=21, line="Lana Del Rey\u2019s \u2018Calico Christmas\u2019 out tomorrow"),
     dict(n=22, line="RBI rate decision due Friday; markets watch"),
     dict(n=23, line="Gold in focus ahead of the Fed meeting"),
     dict(n=24, line="Art Basel Miami week under way"),
     dict(n=25, line="Meghalaya meets on Shillong ropeway plan"),
-    dict(n=26, line="Delhi sets Dec 7 deadline for voter forms"),
-    dict(n=27, line="Kerala plans air-sea cargo hub at Vizhinjam"),
-    dict(n=28, line="IIT Kanpur Day 1: 817 placement offers"),
-    dict(n=29, line="Mohanlal unveils \u2018Athimanoharam\u2019 teaser"),
-    dict(n=30, line="Shabana Azmi visited in hospital, foot fracture"),
-    dict(n=31, line="Thanjavur station marks 165 years"),
-    dict(n=32, line="DRDO names Jagannath Nayak as chief"),
-    dict(n=33, line="Pacific albacore limit set at 56,096 tonnes"),
-    dict(n=34, line="PNG PM pledges pathway for Bougainville"),
+    dict(n=26, line="Australian services PMI sinks to 46.3 in November"),
+    dict(n=27, line="Australia approves biggest coal mine in NSW history"),
+    dict(n=28, line="Sheffield Shield round six begins across Australia"),
+    dict(n=29, line="Rajya Sabha votes on three bills; sitting ends"),
+    dict(n=30, line="Modi to speak in Rajya Sabha today"),
+    dict(n=31, line="India services PMI due at 10:30 this morning"),
+    dict(n=32, line="Tottenham host Fulham to close midweek round"),
+    dict(n=33, line="Trafalgar Square tree lights go on at 6pm"),
+    dict(n=34, line="US ISM services PMI and jobless claims due today"),
     dict(n=35, line="Bougainville MP: aspiration remains alive"),
     dict(n=36, line="Japan FM Motegi writes of Pacific \u2018Kizuna\u2019"),
     dict(n=37, line="US proposes voluntary Pacific tuna transfers"),
     dict(n=38, line="Pacific tuna control at risk from transhipment"),
-    dict(n=39, line="Canada probes suspected AI attack on ministry"),
-    dict(n=40, line="Settlers set fire to churches in West Bank"),
+    dict(n=39, line="Singapore PM Wong visits Ho Chi Minh City today"),
+    dict(n=40, line="Juventus host Sassuolo in Coppa Italia last 16"),
 ]
 
 NUMBERS = [
@@ -117,12 +117,12 @@ NUMBERS = [
     ("3,200 km", "FROM EARTH AT ITS NEAREST"),
     ("159", "HONG KONG FIRE TOLL"),
     ("4.5\u20132.5", "CHESS: SINDAROV LEADS"),
-    ("56,096 t", "PACIFIC ALBACORE LIMIT"),
-    ("817", "IIT KANPUR DAY-1 OFFERS"),
+    ("50.9", "JAPAN SERVICES PMI"),
+    ("A$1.54bn", "AUSTRALIA TRADE SURPLUS"),
 ]
 
 DATECHECK = [
-    ("Buffett died", "2 Dec"),
+    ("Buffett died", "1 Dec"),
     ("Caine died", "1 Dec"),
     ("Ukraine strikes", "2 Dec"),
     ("Epstein bill", "1\u20132 Dec"),
@@ -141,10 +141,8 @@ ALSO_CHECKED = (
     "MSF clinic strike 27 Nov \u00b7 Cloud One breach reported 27 Nov \u00b7 OpenAI countersuit 27 Nov \u00b7 "
     "Iran Starlink report 28 Nov \u00b7 ITLOS Falklands ruling 28 Nov \u00b7 Slopaganda named 30 Nov \u00b7 "
     "Mexico quake 30 Nov \u00b7 Aleutian quake 29\u201330 Nov \u00b7 China weapon test late Oct \u00b7 "
-    "Cape Town bodies 2 Dec \u00b7 November +2.05\u00b0C data 2 Dec \u00b7 Brent $96 / Sensex \u2212852, 2 Dec \u00b7 "
-    "Haaland 178th goal 2 Dec \u00b7 England T20I finale 2 Dec \u00b7 Duterte trial opened 30 Nov \u00b7 "
-    "Hong Kong fire began 26 Nov \u00b7 Kim arrived Beijing 1 Dec \u00b7 Hasan stay granted 30 Nov \u00b7 "
-    "Hasina return plan announced 24 Nov."
+    "Cape Town bodies 2 Dec \u00b7 Haaland 178th goal 2 Dec \u00b7 England T20I finale 2 Dec \u00b7 "
+    "Hasan stay vacated 2 Dec."
 )
 
 # lat, lon of each pictured story's pin on the world map, plus a small
@@ -153,7 +151,7 @@ PINS = [
     (1, -25, 5, 0, 0), (2, 6.1, 46.2, -7, -7), (3, -96.0, 41.3, 0, 0),
     (4, -0.1, 51.5, 3, -11), (5, -77.0, 38.9, -7, 5), (6, 155.0, -6.0, 0, 0),
     (7, 114.2, 22.3, -5, 7), (8, 116.4, 39.9, 7, -7), (9, -80.2, 25.8, 9, 7),
-    (10, -97.8, 31.1, -3, -9), (11, 4.3, 52.1, 9, 1), (12, 56.5, 26.5, 0, 0),
+    (10, -97.8, 31.1, -3, -9), (11, 4.3, 52.1, 9, 1), (12, -74.0, 40.7, 10, -10),
     (13, 18.4, -33.9, 0, 0),
 ]
 
